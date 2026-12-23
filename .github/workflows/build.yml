@@ -53,7 +53,7 @@ jobs:
   build:
     name: Bauen und hochladen
     needs: [check_certs, test]
-    runs-on: macos-26
+    runs-on: xcode-27
     env:
       TEAMID: ${{ secrets.TEAMID }}
       GH_PAT: ${{ secrets.GH_PAT }}
